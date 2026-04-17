@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Professional iOS-style calculator with a first-number x21 rule.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Calculator x21</title>
+</head>
+<body>
+  <main class="app-shell">
+    <section class="calculator" aria-label="iOS-style calculator">
+      <header class="display-panel">
+        <p class="display-history" id="history" aria-live="polite">0 &times; 21</p>
+        <output class="display-main" id="display" aria-live="assertive">0</output>
+      </header>
+
+      <div class="keys" id="keys">
+        <button class="key key--utility" type="button" data-action="clear" aria-label="Clear">C</button>
+        <button class="key key--utility" type="button" data-action="sign" aria-label="Toggle sign">+/-</button>
+        <button class="key key--utility" type="button" data-action="percent" aria-label="Percent">%</button>
+        <button class="key key--operator" type="button" data-action="operator" data-operator="/" aria-label="Divide">&divide;</button>
+
+        <button class="key key--number" type="button" data-action="digit" data-value="7">7</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="8">8</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="9">9</button>
+        <button class="key key--operator" type="button" data-action="operator" data-operator="*" aria-label="Multiply">&times;</button>
+
+        <button class="key key--number" type="button" data-action="digit" data-value="4">4</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="5">5</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="6">6</button>
+        <button class="key key--operator" type="button" data-action="operator" data-operator="-" aria-label="Subtract">&minus;</button>
+
+        <button class="key key--number" type="button" data-action="digit" data-value="1">1</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="2">2</button>
+        <button class="key key--number" type="button" data-action="digit" data-value="3">3</button>
+        <button class="key key--operator" type="button" data-action="operator" data-operator="+" aria-label="Add">+</button>
+
+        <button class="key key--number key--wide" type="button" data-action="digit" data-value="0">0</button>
+        <button class="key key--number" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+        <button class="key key--operator" type="button" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
